@@ -1,4 +1,4 @@
-From 58e1d1ebb78bfdaf05f4c6e8abf8d4908dfa038a Mon Sep 17 00:00:00 2001
+From 1df2c822c996ad767f2f45570ab2686458f7604a Mon Sep 17 00:00:00 2001
 From: Laszlo Ersek <lersek@redhat.com>
 Date: Thu, 20 Feb 2014 22:54:45 +0100
 Subject: OvmfPkg: increase max debug message length to 512 (RHEL only)
@@ -18,15 +18,20 @@ Notes about the 20170228-c325e41585e3 -> 20171011-92d07e48907f rebase:
 
 - no changes
 
+Notes about the 20171011-92d07e48907f -> 20180508-ee3198e672e2 rebase:
+
+- no changes
+
 Signed-off-by: Laszlo Ersek <lersek@redhat.com>
 (cherry picked from commit bfe568d18dba15602604f155982e3b73add63dfb)
 (cherry picked from commit 29435a32ec9428720c74c454ce9817662e601fb6)
+(cherry picked from commit 58e1d1ebb78bfdaf05f4c6e8abf8d4908dfa038a)
 ---
  OvmfPkg/Library/PlatformDebugLibIoPort/DebugLib.c | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/OvmfPkg/Library/PlatformDebugLibIoPort/DebugLib.c b/OvmfPkg/Library/PlatformDebugLibIoPort/DebugLib.c
-index 5435767..01016c3 100644
+index 36cde54..c0c4eae 100644
 --- a/OvmfPkg/Library/PlatformDebugLibIoPort/DebugLib.c
 +++ b/OvmfPkg/Library/PlatformDebugLibIoPort/DebugLib.c
 @@ -27,7 +27,7 @@
@@ -37,7 +42,7 @@ index 5435767..01016c3 100644
 +#define MAX_DEBUG_MESSAGE_LENGTH  0x200
  
  /**
-   This constructor function does not have to do anything.
+   Prints a debug message to the debug output device if the specified error level is enabled.
 -- 
 1.8.3.1
 
