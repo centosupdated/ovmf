@@ -1,4 +1,4 @@
-From d2066c1748f885043026c51dec1bc8d6d406ae8f Mon Sep 17 00:00:00 2001
+From 1facdd58e946c584a3dc1e5be8f2f837b5a7c621 Mon Sep 17 00:00:00 2001
 From: Laszlo Ersek <lersek@redhat.com>
 Date: Tue, 25 Feb 2014 18:40:35 +0100
 Subject: MdeModulePkg: TerminalDxe: add other text resolutions (RHEL only)
@@ -54,9 +54,8 @@ the most frequent (1d) values from the intersection, and eg. the MODE
 command in the UEFI shell will offer the "best" (ie. full screen)
 resolution too.
 
-Upstream status: three calendar months (with on-and-off discussion and
-patches) have not been enough to find a solution to this problem that
-would please all stakeholders.
+Upstreaming efforts for this patch have been discontinued; it was clear
+from the off-list thread that consensus was impossible to reach.
 
 Notes about the 20160608b-988715a -> 20170228-c325e41585e3 rebase:
 
@@ -68,14 +67,20 @@ Notes about the 20170228-c325e41585e3 -> 20171011-92d07e48907f rebase:
 
 - no changes
 
+Notes about the 20171011-92d07e48907f -> 20180508-ee3198e672e2 rebase:
+
+- update commit message as requested in
+  <https://bugzilla.redhat.com/show_bug.cgi?id=1503316#c0>
+
 Signed-off-by: Laszlo Ersek <lersek@redhat.com>
 (cherry picked from commit 99dc3720ac86059f60156197328cc433603c536e)
+(cherry picked from commit d2066c1748f885043026c51dec1bc8d6d406ae8f)
 ---
  .../Universal/Console/TerminalDxe/Terminal.c       | 41 ++++++++++++++++++++--
  1 file changed, 38 insertions(+), 3 deletions(-)
 
 diff --git a/MdeModulePkg/Universal/Console/TerminalDxe/Terminal.c b/MdeModulePkg/Universal/Console/TerminalDxe/Terminal.c
-index 60de2d4..c90879b 100644
+index 66dd3ad..78a1983 100644
 --- a/MdeModulePkg/Universal/Console/TerminalDxe/Terminal.c
 +++ b/MdeModulePkg/Universal/Console/TerminalDxe/Terminal.c
 @@ -113,9 +113,44 @@ TERMINAL_DEV  mTerminalDevTemplate = {
